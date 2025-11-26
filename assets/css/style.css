@@ -1,0 +1,171 @@
+body {
+    background-color: #252323;
+    color: #fff;
+
+}
+/* #container {
+    max-width: 1200px;
+} */
+/* Header */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.logo {
+    margin:0 40px;
+}
+.icon-logo {
+    position: absolute;
+    left: 0;
+}
+.icon-img {
+    height: 50px;
+}
+.text-header {
+    font-size: 69px;
+}
+.time {
+    font-size: 19px;
+    position: absolute;
+    bottom: -4px;
+    left: 16%;
+}
+.day {
+    margin: 0 40px 0 0;
+}
+.list-items {
+    list-style: none;
+    font-size: 30px;
+    font-weight: 700;
+    display: flex;
+    gap: 20px;
+}
+.item {
+    padding: 0 5px;
+    cursor: pointer;
+}
+.item.active {
+    text-decoration: underline;
+}
+
+.change-temperature {
+    display: flex;
+    align-items: center;
+    margin: 30px 40px;
+}
+.toggle {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+.toggle input {
+  display: none;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #333;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #fff;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #060;
+}
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Main */
+#main {
+    margin: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.search {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    color: #000;
+    margin-top: 20px;
+    width: 500px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    
+}
+.search input {
+    outline: none;
+    border: none;
+    font-size: 24px;
+    margin-left: 20px;
+    width: 100%;
+}
+.search i {
+    font-size: 24px;
+    margin-left: 20px;
+}
+.content {
+    background: linear-gradient(-45deg,#e66465, #9198e5);
+    margin-top: 20px;
+    border-radius: 25px;
+    padding: 20px;
+}
+.location {
+    font-size: 24px;
+}
+.temperature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+}
+.temperature span, 
+.temperature i {
+
+    font-size: 50px;
+}
+.icon-temperature {
+    height: 50px;
+}
+.datetime span {
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 18px;
+}
+.lists-view {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-left: 0;
+    margin-top: 50px;
+}
+.view {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}

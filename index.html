@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <title>Weather API</title>
+  </head>
+  <body>
+    <div id="container">
+      <header>
+        <nav id="navbar">
+          <div class="logo">
+            <div class="icon-logo">
+              <img
+                src="./assets/images/icon.png"
+                alt="Icon Logo"
+                class="icon-img"
+              />
+            </div>
+            <span class="text-header">WeatherMe</span>
+            <span class="time">21:00 pm</span>
+          </div>
+          <div class="day">
+            <ul class="list-items">
+              <li class="item active">Today</li>
+              <li class="item">Tomorow</li>
+            </ul>
+          </div>
+        </nav>
+      </header>
+      <div class="change-temperature">
+        <span>℃</span>
+        <label class="toggle">
+          <input type="checkbox" id="btnToggle" name="btnToggle" />
+          <span class="slider"></span>
+        </label>
+        <span>℉</span>
+      </div>
+      <main id="main">
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search location ..." />
+        </div>
+
+        <div class="content">
+          <div class="location">
+            Ha noi <i class="fa-solid fa-location-dot"></i>
+          </div>
+
+          <div class="temperature">
+            <i class="fa-solid fa-temperature-high"></i>
+            <span>27℃</span>
+            <img src="./assets/images/1.png" alt="" class="icon-temperature" />
+          </div>
+
+          <div class="datetime">
+            <span>Aug 23, Tue</span>
+          </div>
+
+          <div>
+            <ul class="lists-view">
+              <li class="view">
+                <span>Humidity</span>
+                <span>99%</span>
+              </li>
+              <li class="view">
+                <span>Visiblity</span>
+                <span>8km</span>
+              </li>
+              <li class="view">
+                <span>Air Pressure</span>
+                <span>1005hPa</span>
+              </li>
+              <li class="view">
+                <span>Wind</span>
+                <span>2mph</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
